@@ -81,12 +81,12 @@
         "@type": "ContactPoint",
         "email": "infosafepk@proton.me",
         "contactType": "customer support",
-        "url": "https://safepk.net/pages/contact.html"
+        "url": "https://safepk.net/pages/contact"
       },
       "founder": {
         "@type": "Person",
         "name": "Kamran Liaquat",
-        "url": "https://safepk.net/kamran-liaquat.html"
+        "url": "https://safepk.net/kamran-liaquat"
       },
       "description": "Independent cybersecurity awareness and education project focused on helping internet users in Pakistan understand online security, recognize scams, and protect their accounts."
     }
@@ -162,6 +162,9 @@
     <link rel="stylesheet" href="css/responsive.css" /> <!-- External stylesheet, favicon, manifest ya canonical URL link -->
     <link rel="manifest" href="manifest.json" /> <!-- External stylesheet, favicon, manifest ya canonical URL link -->
     <meta name="theme-color" content="#2563EB" />
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6562313486377298"
+     crossorigin="anonymous"></script>
   </head>
   <body>
     <!-- Top sticky navigation Header controls -->
@@ -201,7 +204,6 @@
           <a href="pages/learn.html" class="nav-link">Articles</a>
           <a href="pages/tools.html" class="nav-link">Report Generator</a>
           <a href="pages/directory.html" class="nav-link">Directory</a>
-          <a href="pages/help.html" class="nav-link">Help Center</a>
         </nav>
       </div>
     </header>
@@ -539,23 +541,6 @@
         </details>
       </div>
     </section>
-
-    <!-- Support SafePK Voluntary Donation Section -->
-    <section class="animate-fade-in" style="margin-top: 3.5rem; margin-bottom: 1rem;">
-      <div class="ui-card" style="padding: 2.25rem 2rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem;">
-        <div style="max-width: 620px;">
-          <h2 style="font-size: 1.35rem; font-weight: 700; color: var(--text-primary); margin: 0 0 0.35rem 0;">Support SafePK</h2> <!-- Section ki main sub-heading (H2) -->
-          <p style="font-size: 0.925rem; color: var(--text-secondary); margin: 0; line-height: 1.5;">
-            Help us keep cybersecurity awareness and digital-safety resources accessible to everyone.
-          </p>
-        </div>
-        <div>
-          <a href="donate.html" class="btn btn-primary" style="font-size: 0.875rem; padding: 0.65rem 1.35rem;">
-            <i data-lucide="heart" class="w-4 h-4"></i> Support SafePK
-          </a>
-        </div>
-      </div>
-    </section>
   </div>
 </main>
 
@@ -565,9 +550,8 @@
         <nav class="footer-minimal-nav" aria-label="Footer Main Links">
           <a href="pages/about.html" class="footer-minimal-link">About</a>
           <a href="pages/reviews.html" class="footer-minimal-link">Feedback &amp; Reviews</a>
-          <a href="sponsor.html" class="footer-minimal-link">Sponsor</a>
-                  <a href="pages/contact.html" class="footer-minimal-link">Contact</a>
-</nav>
+          <a href="pages/contact.html" class="footer-minimal-link">Contact</a>
+        </nav>
 
         <nav class="footer-minimal-legal" aria-label="Legal Policies">
           <a href="pages/privacy-policy.html" class="footer-minimal-legal-link">Privacy Policy</a>
@@ -651,20 +635,18 @@
 
         grid.innerHTML = articles.map(art => `
           <div class="main-article-card ui-card ui-card-interactive" style="padding: 0; overflow: hidden; display: flex; flex-direction: column; cursor: pointer;" onclick="openMainArticleModal(${art.id})">
-            <div style="position: relative; width: 100%; aspect-ratio: 16 / 9; background: var(--bg-tertiary); overflow: hidden;">
+            <div style="width: 100%; aspect-ratio: 16 / 9; background: var(--bg-tertiary); overflow: hidden;">
               <img src="${art.image}" alt="${art.title}" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
-              <div style="position: absolute; top: 0.75rem; left: 0.75rem; background: rgba(15, 23, 42, 0.85); backdrop-filter: blur(4px); color: #ffffff; padding: 0.2rem 0.55rem; border-radius: var(--radius-xs); font-size: 0.65rem; font-family: var(--font-mono); font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">
-                ${art.category}
-              </div>
             </div>
-            <div style="padding: 1.25rem; display: flex; flex-direction: column; flex: 1;">
-              <h3 style="font-size: 1.05rem; font-weight: 700; color: var(--text-primary); line-height: 1.4; margin-bottom: 0.5rem;">${art.title}</h3>
-              <p style="font-size: 0.84rem; color: var(--text-secondary); line-height: 1.55; margin-bottom: 1.25rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;">${art.summary}</p>
-              <div style="margin-top: auto; display: flex; align-items: center; justify-content: space-between; padding-top: 0.75rem; border-top: 1px solid var(--border-color);">
-                <span style="font-size: 0.75rem; color: var(--text-muted); display: flex; align-items: center; gap: 0.35rem;">
+            <div style="padding: 1.35rem; display: flex; flex-direction: column; flex: 1;">
+              <span class="article-category">${art.category}</span>
+              <h3 style="font-size: 1.06rem; font-weight: 700; color: var(--text-primary); line-height: 1.38; margin-bottom: 0.5rem;">${art.title}</h3>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1.25rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;">${art.summary}</p>
+              <div style="margin-top: auto; display: flex; align-items: center; justify-content: space-between; padding-top: 0.85rem; border-top: 1px solid var(--border-muted);">
+                <span style="font-size: 0.76rem; color: var(--text-muted); display: flex; align-items: center; gap: 0.35rem;">
                   <i data-lucide="clock" class="w-3.5 h-3.5"></i> ${art.readTime}
                 </span>
-                <span style="font-size: 0.75rem; font-weight: 700; color: var(--color-primary); display: flex; align-items: center; gap: 0.25rem;">
+                <span style="font-size: 0.78rem; font-weight: 700; color: var(--color-primary); display: flex; align-items: center; gap: 0.25rem;">
                   Read Guide <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
                 </span>
               </div>
@@ -697,9 +679,10 @@
             <img src="${art.image}" alt="${art.title}" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block;" />
           </div>
 
-          <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
-            <span style="font-size: 0.7rem; font-family: var(--font-mono); font-weight: 700; text-transform: uppercase; color: var(--color-primary); background: rgba(var(--color-primary-rgb), 0.1); padding: 0.25rem 0.5rem; border-radius: var(--radius-xs);">${art.category}</span>
-            <span style="font-size: 0.75rem; color: var(--text-muted); display: flex; align-items: center; gap: 0.25rem;"><i data-lucide="clock" class="w-3.5 h-3.5"></i> ${art.readTime}</span>
+          <div style="display: flex; align-items: center; gap: 0.6rem; margin-bottom: 1.1rem; font-size: 0.8rem;">
+            <span style="font-weight: 700; color: var(--color-primary);">${art.category}</span>
+            <span aria-hidden="true" style="color: var(--text-muted);">&middot;</span>
+            <span style="color: var(--text-muted); display: inline-flex; align-items: center; gap: 0.3rem;"><i data-lucide="clock" class="w-3.5 h-3.5"></i> ${art.readTime}</span>
           </div>
 
           <!-- Section 1: Clear Explanation -->
@@ -707,7 +690,7 @@
             <div class="modal-section-title text-primary" style="display: flex; align-items: center; gap: 0.4rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--color-primary);">
               <i data-lucide="info" class="w-4 h-4"></i> Clear Explanation
             </div>
-            <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; margin: 0;">${art.explanation}</p>
+            <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.65; margin: 0;">${art.explanation}</p>
           </div>
 
           <!-- Section 2: How the Scam / Threat Works -->
@@ -715,7 +698,7 @@
             <div class="modal-section-title text-indigo" style="display: flex; align-items: center; gap: 0.4rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--color-indigo);">
               <i data-lucide="git-branch" class="w-4 h-4"></i> How the Scam Operates Step-by-Step
             </div>
-            <div style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6; white-space: pre-line; background: var(--bg-tertiary); padding: 1rem; border-radius: var(--radius-md); border-left: 3px solid var(--color-indigo);">${art.howItWorks}</div>
+            <div style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.65; white-space: pre-line; background: var(--bg-tertiary); padding: 1rem 1.15rem; border-radius: var(--radius-md); border: 1px solid var(--border-color);">${art.howItWorks}</div>
           </div>
 
           <!-- Section 3: Warning Signs -->
@@ -725,9 +708,9 @@
             </div>
             <div class="modal-list-group">
               ${art.warningSigns.map(sign => `
-                <div class="modal-list-item modal-list-danger" style="display: flex; gap: 0.75rem; align-items: flex-start; padding: 0.75rem; background: rgba(239, 68, 68, 0.05); border-radius: var(--radius-sm); margin-bottom: 0.5rem;">
+                <div class="modal-list-item modal-list-danger" style="display: flex; gap: 0.75rem; align-items: flex-start; padding: 0.75rem; background: rgba(239, 68, 68, 0.04); border-radius: var(--radius-sm); margin-bottom: 0.5rem;">
                   <i data-lucide="alert-circle" class="w-4 h-4 text-danger" style="flex-shrink: 0; margin-top: 0.2rem;"></i>
-                  <span style="font-size: 0.82rem; color: var(--text-primary); line-height: 1.4;">${sign}</span>
+                  <span style="font-size: 0.82rem; color: var(--text-primary); line-height: 1.45;">${sign}</span>
                 </div>
               `).join('')}
             </div>
@@ -740,9 +723,9 @@
             </div>
             <div class="modal-list-group">
               ${art.whatToDo.map(step => `
-                <div class="modal-list-item modal-list-warning" style="display: flex; gap: 0.75rem; align-items: flex-start; padding: 0.75rem; background: rgba(245, 158, 11, 0.05); border-radius: var(--radius-sm); margin-bottom: 0.5rem;">
+                <div class="modal-list-item modal-list-warning" style="display: flex; gap: 0.75rem; align-items: flex-start; padding: 0.75rem; background: rgba(245, 158, 11, 0.04); border-radius: var(--radius-sm); margin-bottom: 0.5rem;">
                   <i data-lucide="check-circle-2" class="w-4 h-4 text-warning" style="flex-shrink: 0; margin-top: 0.2rem;"></i>
-                  <span style="font-size: 0.82rem; color: var(--text-primary); line-height: 1.4;">${step}</span>
+                  <span style="font-size: 0.82rem; color: var(--text-primary); line-height: 1.45;">${step}</span>
                 </div>
               `).join('')}
             </div>
@@ -755,9 +738,9 @@
             </div>
             <div class="modal-list-group">
               ${art.preventionSteps.map(step => `
-                <div class="modal-list-item modal-list-success" style="display: flex; gap: 0.75rem; align-items: flex-start; padding: 0.75rem; background: rgba(16, 185, 129, 0.05); border-radius: var(--radius-sm); margin-bottom: 0.5rem;">
+                <div class="modal-list-item modal-list-success" style="display: flex; gap: 0.75rem; align-items: flex-start; padding: 0.75rem; background: rgba(16, 185, 129, 0.04); border-radius: var(--radius-sm); margin-bottom: 0.5rem;">
                   <i data-lucide="shield-check" class="w-4 h-4 text-success" style="flex-shrink: 0; margin-top: 0.2rem;"></i>
-                  <span style="font-size: 0.82rem; color: var(--text-primary); line-height: 1.4;">${step}</span>
+                  <span style="font-size: 0.82rem; color: var(--text-primary); line-height: 1.45;">${step}</span>
                 </div>
               `).join('')}
             </div>
@@ -768,7 +751,7 @@
             <div class="modal-section-title text-primary" style="display: flex; align-items: center; gap: 0.4rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--color-primary);">
               <i data-lucide="lightbulb" class="w-4 h-4"></i> Practical Advice &amp; Key Takeaway
             </div>
-            <p style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; font-style: italic; background: rgba(var(--color-primary-rgb), 0.06); padding: 1rem; border-radius: var(--radius-md); border-left: 3px solid var(--color-primary); margin: 0;">${art.practicalAdvice}</p>
+            <p style="font-size: 0.88rem; color: var(--text-primary); line-height: 1.65; background: rgba(var(--color-primary-rgb), 0.05); padding: 1rem 1.15rem; border-radius: var(--radius-md); border: 1px solid rgba(var(--color-primary-rgb), 0.16); margin: 0;">${art.practicalAdvice}</p>
           </div>
         `;
 

@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
 Disallow: /data/
-Disallow: /*?*
 
 Sitemap: https://safepk.net/sitemap.xml

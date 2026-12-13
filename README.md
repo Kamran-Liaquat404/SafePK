@@ -97,15 +97,12 @@ safepk/
 ├── family.html                 # Audience hub: Families & Security Checklist
 ├── freelancers.html            # Audience hub: Freelancers & Business Safety
 ├── organizations.html          # Audience hub: Organizations & Workplace Defense
-├── donate.html                 # Voluntary community contribution page (Official QR)
-├── sponsor.html                # Sponsorship & public infrastructure support
 ├── kamran-liaquat.html         # Founder profile & transparency notice
 │
 ├── pages/                      # Application sub-pages
 │   ├── learn.html              # Scam Awareness Library (Search & Categories)
 │   ├── tools.html              # Incident Report Generator Tool
 │   ├── directory.html          # Verified Pakistan Helplines Directory
-│   ├── help.html               # Emergency Help & Incident Action Workflows
 │   ├── reviews.html            # Verified Community Feedback & Reviews
 │   ├── about.html              # Mission, principles & initiative details
 │   ├── contact.html            # Official contact & communication channels
@@ -133,8 +130,7 @@ safepk/
 │
 ├── assets/                     # Visual assets & images
 │   ├── images/
-│   │   ├── safepk-logo.png     # Official SafePK brand logo
-│   │   └── safepk-official-qr.svg # Official contribution QR code (Ubank / Raast)
+│   │   └── safepk-logo.png     # Official SafePK brand logo
 │   └── [audience]/pictures/    # Curated, lightweight article illustrations
 │
 ├── _redirects                  # Cloudflare Pages 301 canonical redirect rules
@@ -163,13 +159,12 @@ SafePK is an independent, non-governmental public cybersecurity awareness projec
 
 ---
 
-## 🤝 Community & Support
+## 🤝 Community
 
-SafePK is sustained voluntarily to keep public cybersecurity education 100% free for every internet user in Pakistan.
+SafePK keeps public cybersecurity education 100% free for every internet user in Pakistan.
 
 - **Founder:** Kamran Liaquat
 - **Official Inquiries:** [infosafepk@proton.me](mailto:infosafepk@proton.me)
-- **Voluntary Contributions:** View our official [Support SafePK Page](https://safepk.net/donate.html) (Ubank / Raast QR: `FATIMA - 3839`).
 
 ---
 

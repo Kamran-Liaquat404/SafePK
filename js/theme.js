@@ -119,14 +119,7 @@ function ensureFooterFeedbackLink() {
       link.className = 'footer-minimal-link';
       link.textContent = 'Feedback & Reviews';
 
-      const sponsorLink = Array.from(nav.querySelectorAll('a')).find((a) =>
-        (a.getAttribute('href') || '').includes('sponsor.html')
-      );
-      if (sponsorLink) {
-        nav.insertBefore(link, sponsorLink);
-      } else {
-        nav.appendChild(link);
-      }
+      nav.appendChild(link);
     }
 
     const hasContact = Array.from(nav.querySelectorAll('a')).some((a) => {
@@ -294,8 +287,6 @@ const ALL_SITE_PAGES = [
   '/family.html',
   '/organizations.html',
   '/freelancers.html',
-  '/donate.html',
-  '/sponsor.html',
   '/kamran-liaquat.html',
   '/about.html',
   '/pages/about.html',
@@ -304,9 +295,7 @@ const ALL_SITE_PAGES = [
   '/pages/cyber-assistance-disclaimer.html',
   '/pages/directory.html',
   '/pages/disclaimer.html',
-  '/pages/donate.html',
   '/pages/external-links-policy.html',
-  '/pages/help.html',
   '/pages/reviews.html',
   '/pages/learn.html',
   '/pages/privacy-policy.html',

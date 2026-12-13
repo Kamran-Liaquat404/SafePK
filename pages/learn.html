@@ -37,12 +37,66 @@
       }
     </script>
 
+    <script>
+      (function () {
+        try {
+          var params = new URLSearchParams(window.location.search);
+          var legacySlug = (params.get('id') || params.get('article') || '').trim().toLowerCase().replace(/\.html$/, '');
+          if (legacySlug) {
+            var validSlugs = {
+              'easypaisa-fake-screenshots': 'easypaisa-fake-screenshots',
+              'easypaisa-fraud': 'easypaisa-fraud',
+              'whatsapp-scams': 'whatsapp-scams',
+              'otp-scams': 'otp-scams',
+              'sim-swap-fraud': 'sim-swap-fraud',
+              'jazzcash-fraud': 'jazzcash-fraud',
+              'phishing-scams': 'phishing-scams',
+              'fake-job-scams': 'fake-job-scams',
+              'fake-prize-scams': 'fake-prize-scams',
+              'fake-banking-calls': 'fake-banking-calls',
+              'facebook-scams': 'facebook-scams',
+              'instagram-scams': 'instagram-scams',
+              'tiktok-scams': 'tiktok-scams',
+              'email-security': 'email-security',
+              'fake-websites': 'fake-websites',
+              'qr-code-scams': 'qr-code-scams',
+              'public-wifi-risks': 'public-wifi-risks',
+              'identity-theft': 'identity-theft',
+              'online-shopping-scams': 'online-shopping-scams',
+              'ai-voice-scams': 'ai-voice-scams',
+              'deepfake-awareness': 'deepfake-awareness',
+              'cyber-bullying': 'cyber-bullying',
+              'online-blackmail': 'online-blackmail',
+              'olx-advance-scams': 'olx-advance-scams',
+              'daraz-task-scams': 'daraz-task-scams',
+              'crypto-mining-apps': 'crypto-mining-apps',
+              'hajj-umrah-scams': 'hajj-umrah-scams',
+              'loan-app-extortion': 'loan-app-extortion',
+              'car-rental-scams': 'car-rental-scams',
+              'academic-writing-scams': 'academic-writing-scams',
+              'foreign-visa-scams': 'foreign-visa-scams',
+              'charity-ramadan-scams': 'charity-ramadan-scams',
+              'romance-crypto-scams': 'romance-crypto-scams'
+            };
+            var target = validSlugs[legacySlug];
+            if (target) {
+              var canonicalLink = document.querySelector('link[rel="canonical"]');
+              if (canonicalLink) {
+                canonicalLink.setAttribute('href', 'https://safepk.net/learn/' + target);
+              }
+              window.location.replace('../learn/' + target + '.html');
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+
     <!-- Primary Technical SEO & Canonical Metadata -->
     <title>Cybersecurity Articles & Online Scam Guides | SafePK</title>
-    <meta name="description" content="Explore educational articles on online scams in Pakistan, including WhatsApp account safety, mobile wallet protection, fake links, and account recovery steps." />
+    <meta name="description" content="Explore educational articles on online scams in Pakistan, including Easypaisa fake screenshots, WhatsApp account safety, mobile wallet protection, OTP scams, and account recovery steps." />
     <meta name="author" content="SafePK" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://safepk.net/pages/learn.html" /> <!-- External stylesheet, favicon, manifest ya canonical URL link -->
+    <link rel="canonical" href="https://safepk.net/pages/learn" />
 
     <!-- Favicon & Apple Touch Icons -->
     <link rel="icon" type="image/png" href="../assets/images/safepk-logo.png" /> <!-- External stylesheet, favicon, manifest ya canonical URL link -->
@@ -51,8 +105,8 @@
     <!-- Open Graph Metadata -->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Cybersecurity Articles & Online Scam Guides | SafePK" />
-    <meta property="og:description" content="Explore educational articles on online scams in Pakistan, including WhatsApp account safety, mobile wallet protection, fake links, and account recovery steps." />
-    <meta property="og:url" content="https://safepk.net/pages/learn.html" />
+    <meta property="og:description" content="Explore educational articles on online scams in Pakistan, including Easypaisa fake screenshots, WhatsApp account safety, mobile wallet protection, OTP scams, and account recovery steps." />
+    <meta property="og:url" content="https://safepk.net/pages/learn" />
     <meta property="og:image" content="https://safepk.net/assets/images/safepk-logo.png" />
     <meta property="og:site_name" content="SafePK" />
     <meta property="og:locale" content="en_PK" />
@@ -60,7 +114,7 @@
     <!-- Twitter / X Card Metadata -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Cybersecurity Articles & Online Scam Guides | SafePK" />
-    <meta name="twitter:description" content="Explore educational articles on online scams in Pakistan, including WhatsApp account safety, mobile wallet protection, fake links, and account recovery steps." />
+    <meta name="twitter:description" content="Explore educational articles on online scams in Pakistan, including Easypaisa fake screenshots, WhatsApp account safety, mobile wallet protection, OTP scams, and account recovery steps." />
     <meta name="twitter:image" content="https://safepk.net/assets/images/safepk-logo.png" />
 
     <!-- Schema.org JSON-LD Structured Data -->
@@ -70,8 +124,8 @@
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "name": "Cybersecurity Articles & Online Scam Guides | SafePK",
-      "url": "https://safepk.net/pages/learn.html",
-      "description": "Explore educational articles on online scams in Pakistan, including WhatsApp account safety, mobile wallet protection, fake links, and account recovery steps.",
+      "url": "https://safepk.net/pages/learn",
+      "description": "Explore educational articles on online scams in Pakistan, including Easypaisa fake screenshots, WhatsApp account safety, mobile wallet protection, OTP scams, and account recovery steps.",
       "isPartOf": {
         "@id": "https://safepk.net/#website"
       },
@@ -83,18 +137,32 @@
             "position": 1,
             "item": {
               "@type": "Article",
+              "headline": "Easypaisa Fake Payment Screenshot & Fake App Scam",
+              "description": "How to verify Easypaisa payment screenshots in 15 seconds, check 3737 SMS alerts and Transaction IDs (TID), and avoid malicious fake receipt APKs.",
+              "articleSection": "Financial Safety",
+              "image": "https://safepk.net/assets/individual/pictures/individual-5.png",
+              "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
+              "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
+              "mainEntityOfPage": "https://safepk.net/learn/easypaisa-fake-screenshots"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "Article",
               "headline": "Phishing Scams (Fake Links)",
               "description": "Fake links imitate trusted bank websites, government portals, courier services, or social media login pages to collect your passwords, banking details, and personal information through SMS, WhatsApp, or email.",
               "articleSection": "Urgent Alerts",
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/phishing-scams.html"
+              "mainEntityOfPage": "https://safepk.net/learn/phishing-scams"
             }
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "item": {
               "@type": "Article",
               "headline": "WhatsApp Verification Code Scams",
@@ -103,12 +171,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/whatsapp-scams.html"
+              "mainEntityOfPage": "https://safepk.net/learn/whatsapp-scams"
             }
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "item": {
               "@type": "Article",
               "headline": "Fake Prize Scams (BISP / Jeeto Pakistan)",
@@ -117,12 +185,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/fake-prize-scams.html"
+              "mainEntityOfPage": "https://safepk.net/learn/fake-prize-scams"
             }
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "item": {
               "@type": "Article",
               "headline": "Fake Job Scams (Online Earning Traps)",
@@ -131,12 +199,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/fake-job-scams.html"
+              "mainEntityOfPage": "https://safepk.net/learn/fake-job-scams"
             }
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "item": {
               "@type": "Article",
               "headline": "Easypaisa Scam (Fake SMS & Calls)",
@@ -145,12 +213,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/easypaisa-fraud.html"
+              "mainEntityOfPage": "https://safepk.net/learn/easypaisa-fraud"
             }
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 7,
             "item": {
               "@type": "Article",
               "headline": "JazzCash Helpline & Verification Scams",
@@ -159,12 +227,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/jazzcash-fraud.html"
+              "mainEntityOfPage": "https://safepk.net/learn/jazzcash-fraud"
             }
           },
           {
             "@type": "ListItem",
-            "position": 7,
+            "position": 8,
             "item": {
               "@type": "Article",
               "headline": "OTP (One-Time Password) Protection",
@@ -173,12 +241,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/otp-scams.html"
+              "mainEntityOfPage": "https://safepk.net/learn/otp-scams"
             }
           },
           {
             "@type": "ListItem",
-            "position": 8,
+            "position": 9,
             "item": {
               "@type": "Article",
               "headline": "Unauthorized SIM Replacement (SIM Swap)",
@@ -187,12 +255,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/sim-swap-fraud.html"
+              "mainEntityOfPage": "https://safepk.net/learn/sim-swap-fraud"
             }
           },
           {
             "@type": "ListItem",
-            "position": 9,
+            "position": 10,
             "item": {
               "@type": "Article",
               "headline": "Fake Banking Verification Calls",
@@ -201,12 +269,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/fake-banking-calls.html"
+              "mainEntityOfPage": "https://safepk.net/learn/fake-banking-calls"
             }
           },
           {
             "@type": "ListItem",
-            "position": 10,
+            "position": 11,
             "item": {
               "@type": "Article",
               "headline": "Facebook Fake Profiles & Marketplace Safety",
@@ -215,12 +283,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/facebook-scams.html"
+              "mainEntityOfPage": "https://safepk.net/learn/facebook-scams"
             }
           },
           {
             "@type": "ListItem",
-            "position": 11,
+            "position": 12,
             "item": {
               "@type": "Article",
               "headline": "Instagram Giveaway & Investment Safety",
@@ -229,12 +297,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/instagram-scams.html"
+              "mainEntityOfPage": "https://safepk.net/learn/instagram-scams"
             }
           },
           {
             "@type": "ListItem",
-            "position": 12,
+            "position": 13,
             "item": {
               "@type": "Article",
               "headline": "TikTok Earning & Viral Video Safety",
@@ -243,12 +311,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/tiktok-scams.html"
+              "mainEntityOfPage": "https://safepk.net/learn/tiktok-scams"
             }
           },
           {
             "@type": "ListItem",
-            "position": 13,
+            "position": 14,
             "item": {
               "@type": "Article",
               "headline": "Email Phishing & Business Email Verification",
@@ -257,12 +325,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/email-security.html"
+              "mainEntityOfPage": "https://safepk.net/learn/email-security"
             }
           },
           {
             "@type": "ListItem",
-            "position": 14,
+            "position": 15,
             "item": {
               "@type": "Article",
               "headline": "Spotting Fake Shopping & Imitation Websites",
@@ -271,12 +339,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/fake-websites.html"
+              "mainEntityOfPage": "https://safepk.net/learn/fake-websites"
             }
           },
           {
             "@type": "ListItem",
-            "position": 15,
+            "position": 16,
             "item": {
               "@type": "Article",
               "headline": "QR Code Payment Safety",
@@ -285,12 +353,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/qr-code-scams.html"
+              "mainEntityOfPage": "https://safepk.net/learn/qr-code-scams"
             }
           },
           {
             "@type": "ListItem",
-            "position": 16,
+            "position": 17,
             "item": {
               "@type": "Article",
               "headline": "Public Wi-Fi Safety",
@@ -299,12 +367,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/public-wifi-risks.html"
+              "mainEntityOfPage": "https://safepk.net/learn/public-wifi-risks"
             }
           },
           {
             "@type": "ListItem",
-            "position": 17,
+            "position": 18,
             "item": {
               "@type": "Article",
               "headline": "Protecting Your CNIC & Personal Identity",
@@ -313,12 +381,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/identity-theft.html"
+              "mainEntityOfPage": "https://safepk.net/learn/identity-theft"
             }
           },
           {
             "@type": "ListItem",
-            "position": 18,
+            "position": 19,
             "item": {
               "@type": "Article",
               "headline": "Safe Online Shopping Habits",
@@ -327,12 +395,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/online-shopping-scams.html"
+              "mainEntityOfPage": "https://safepk.net/learn/online-shopping-scams"
             }
           },
           {
             "@type": "ListItem",
-            "position": 19,
+            "position": 20,
             "item": {
               "@type": "Article",
               "headline": "AI Voice Impersonation Awareness",
@@ -341,12 +409,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/ai-voice-scams.html"
+              "mainEntityOfPage": "https://safepk.net/learn/ai-voice-scams"
             }
           },
           {
             "@type": "ListItem",
-            "position": 20,
+            "position": 21,
             "item": {
               "@type": "Article",
               "headline": "Edited Photos, AI Media & Digital Privacy",
@@ -355,12 +423,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/deepfake-awareness.html"
+              "mainEntityOfPage": "https://safepk.net/learn/deepfake-awareness"
             }
           },
           {
             "@type": "ListItem",
-            "position": 21,
+            "position": 22,
             "item": {
               "@type": "Article",
               "headline": "Digital Respect & Handling Unwanted Online Contact",
@@ -369,12 +437,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/cyber-bullying.html"
+              "mainEntityOfPage": "https://safepk.net/learn/cyber-bullying"
             }
           },
           {
             "@type": "ListItem",
-            "position": 22,
+            "position": 23,
             "item": {
               "@type": "Article",
               "headline": "Protecting Personal Privacy & Handling Online Pressure",
@@ -383,12 +451,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/online-blackmail.html"
+              "mainEntityOfPage": "https://safepk.net/learn/online-blackmail"
             }
           },
           {
             "@type": "ListItem",
-            "position": 23,
+            "position": 24,
             "item": {
               "@type": "Article",
               "headline": "OLX & Marketplace Advance Payment Safety",
@@ -397,12 +465,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/olx-advance-scams.html"
+              "mainEntityOfPage": "https://safepk.net/learn/olx-advance-scams"
             }
           },
           {
             "@type": "ListItem",
-            "position": 24,
+            "position": 25,
             "item": {
               "@type": "Article",
               "headline": "Online Task & Rating Job Offers",
@@ -411,12 +479,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/daraz-task-scams.html"
+              "mainEntityOfPage": "https://safepk.net/learn/daraz-task-scams"
             }
           },
           {
             "@type": "ListItem",
-            "position": 25,
+            "position": 26,
             "item": {
               "@type": "Article",
               "headline": "Unverified Crypto & Mining Apps",
@@ -425,12 +493,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/crypto-mining-apps.html"
+              "mainEntityOfPage": "https://safepk.net/learn/crypto-mining-apps"
             }
           },
           {
             "@type": "ListItem",
-            "position": 26,
+            "position": 27,
             "item": {
               "@type": "Article",
               "headline": "Verifying Hajj & Umrah Travel Packages",
@@ -439,12 +507,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/hajj-umrah-scams.html"
+              "mainEntityOfPage": "https://safepk.net/learn/hajj-umrah-scams"
             }
           },
           {
             "@type": "ListItem",
-            "position": 27,
+            "position": 28,
             "item": {
               "@type": "Article",
               "headline": "Unlicensed Instant Loan Apps & Data Privacy",
@@ -453,12 +521,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/loan-app-extortion.html"
+              "mainEntityOfPage": "https://safepk.net/learn/loan-app-extortion"
             }
           },
           {
             "@type": "ListItem",
-            "position": 28,
+            "position": 29,
             "item": {
               "@type": "Article",
               "headline": "Verifying Online Car Rental Bookings",
@@ -467,12 +535,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/car-rental-scams.html"
+              "mainEntityOfPage": "https://safepk.net/learn/car-rental-scams"
             }
           },
           {
             "@type": "ListItem",
-            "position": 29,
+            "position": 30,
             "item": {
               "@type": "Article",
               "headline": "Typing & Assignment Job Offer Safety",
@@ -481,12 +549,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/academic-writing-scams.html"
+              "mainEntityOfPage": "https://safepk.net/learn/academic-writing-scams"
             }
           },
           {
             "@type": "ListItem",
-            "position": 30,
+            "position": 31,
             "item": {
               "@type": "Article",
               "headline": "Verifying Overseas Visa & Immigration Consultants",
@@ -495,12 +563,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/foreign-visa-scams.html"
+              "mainEntityOfPage": "https://safepk.net/learn/foreign-visa-scams"
             }
           },
           {
             "@type": "ListItem",
-            "position": 31,
+            "position": 32,
             "item": {
               "@type": "Article",
               "headline": "Safe Charity & Zakat Donations Online",
@@ -509,12 +577,12 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/charity-ramadan-scams.html"
+              "mainEntityOfPage": "https://safepk.net/learn/charity-ramadan-scams"
             }
           },
           {
             "@type": "ListItem",
-            "position": 32,
+            "position": 33,
             "item": {
               "@type": "Article",
               "headline": "Online Friendship & Investment Safety",
@@ -523,7 +591,7 @@
               "image": "https://safepk.net/assets/images/safepk-logo.png",
               "author": { "@type": "Organization", "name": "SafePK", "url": "https://safepk.net/" },
               "publisher": { "@type": "Organization", "name": "SafePK", "logo": { "@type": "ImageObject", "url": "https://safepk.net/assets/images/safepk-logo.png" } },
-              "mainEntityOfPage": "https://safepk.net/learn/romance-crypto-scams.html"
+              "mainEntityOfPage": "https://safepk.net/learn/romance-crypto-scams"
             }
           }
         ]
@@ -536,6 +604,9 @@
     <link rel="stylesheet" href="../css/responsive.css" /> <!-- External stylesheet, favicon, manifest ya canonical URL link -->
     <link rel="manifest" href="../manifest.json" /> <!-- External stylesheet, favicon, manifest ya canonical URL link -->
     <meta name="theme-color" content="#2563EB" />
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6562313486377298"
+     crossorigin="anonymous"></script>
   </head>
   <body>
     <!-- Navigation bar controls -->
@@ -575,7 +646,6 @@
           <a href="learn.html" class="nav-link active">Articles</a>
           <a href="tools.html" class="nav-link">Report Generator</a>
           <a href="directory.html" class="nav-link">Directory</a>
-          <a href="help.html" class="nav-link">Help Center</a>
         </nav>
       </div>
     </header>
@@ -595,6 +665,21 @@
 
         <!-- Loading indicator or dynamic grid cards wrapper -->
         <div id="scams-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; margin-top: 1.5rem; margin-bottom: 4rem;">
+          <a href="../learn/easypaisa-fake-screenshots.html" class="article-card" style="text-decoration: none; color: inherit; display: flex; flex-direction: column;">
+            <img src="../assets/individual/pictures/individual-5.png" alt="Easypaisa Fake Payment Screenshot &amp; Fake App Scam" loading="lazy" />
+            <div class="article-body">
+              <span class="article-category">Financial Safety</span>
+              <h3 class="article-title">Easypaisa Fake Payment Screenshot &amp; Fake App Scam</h3>
+              <p class="article-excerpt">How to verify Easypaisa payment screenshots in 15 seconds, check 3737 SMS alerts and Transaction IDs (TID), and avoid malicious fake receipt APKs.</p>
+              <div class="article-footer">
+                <span>6 min read</span>
+                <span class="read-more-btn">
+                  Read Guide <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                </span>
+              </div>
+            </div>
+          </a>
+
           <a href="../learn/phishing-scams.html" class="article-card" style="text-decoration: none; color: inherit; display: flex; flex-direction: column;"> <!-- Static learn article card link -->
             <img src="../assets/individual/pictures/individual-1.png" alt="Phishing Links &amp; Fake Login Pages" loading="lazy" /> <!-- Article thumbnail image -->
             <div class="article-body"> <!-- Card body container -->
@@ -1084,7 +1169,6 @@
         <nav class="footer-minimal-nav" aria-label="Footer Main Links">
           <a href="about.html" class="footer-minimal-link">About</a>
           <a href="reviews.html" class="footer-minimal-link">Feedback &amp; Reviews</a>
-          <a href="../sponsor.html" class="footer-minimal-link">Sponsor</a>
           <a href="contact.html" class="footer-minimal-link">Contact</a>
         </nav>
 

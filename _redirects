@@ -2,5 +2,12 @@ http://safepk.net/* https://safepk.net/:splat 301!
 http://www.safepk.net/* https://safepk.net/:splat 301!
 https://www.safepk.net/* https://safepk.net/:splat 301!
 /index.html / 301
-/about.html /pages/about.html 301
-/pages/donate.html /donate.html 301
+/about.html /pages/about 301
+/sponsor / 301
+/sponsor.html / 301
+/donate / 301
+/donate.html / 301
+/pages/donate / 301
+/pages/donate.html / 301
+/pages/help / 301
+/pages/help.html / 301

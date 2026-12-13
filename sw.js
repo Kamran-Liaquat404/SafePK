@@ -1,5 +1,5 @@
 
-const CACHE_NAME = 'safepk-pwa-v23';
+const CACHE_NAME = 'safepk-pwa-v26';
 
 const ASSETS_TO_CACHE = [
   // Core structure and shell
@@ -9,7 +9,6 @@ const ASSETS_TO_CACHE = [
   './family.html',
   './organizations.html',
   './freelancers.html',
-  './sponsor.html',
   './kamran-liaquat.html',
   './css/style.css',
   './js/script.js',
@@ -22,7 +21,6 @@ const ASSETS_TO_CACHE = [
   './pages/learn.html',
   './pages/tools.html',
   './pages/directory.html',
-  './pages/help.html',
   './pages/reviews.html',
   './pages/about.html',
   './pages/contact.html',
@@ -115,11 +113,16 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(event.request.url);
 
-  // Never cache Google Translate scripts/requests so language switch works strictly online
+  // Never cache Google Translate or Google AdSense scripts/requests
   if (
     url.hostname.includes('translate.google') ||
     url.hostname.includes('translate.googleapis.com') ||
-    url.hostname.includes('translate-pa.googleapis.com')
+    url.hostname.includes('translate-pa.googleapis.com') ||
+    url.hostname.includes('googlesyndication.com') ||
+    url.hostname.includes('doubleclick.net') ||
+    url.hostname.includes('googleadservices.com') ||
+    url.hostname.includes('adtrafficquality.google') ||
+    (url.hostname.includes('google.com') && url.pathname.startsWith('/pagead'))
   ) {
     return; /* Function ko yahin safely roka ja raha hai */
   }

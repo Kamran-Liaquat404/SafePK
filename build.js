@@ -15,6 +15,7 @@ const itemsToCopy = [
   'manifest.json',
   'sw.js',
   'robots.txt',
+  'ads.txt',
   'sitemap.xml',
   '_redirects',
   '.htaccess',
@@ -32,9 +33,7 @@ const itemsToCopy = [
   'freelancers.html',
   'freelancers',
   'learn',
-  'sponsor.html',
   'kamran-liaquat.html',
-  'donate.html',
   'about.html'
 ];
 
